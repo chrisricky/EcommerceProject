@@ -1,0 +1,12 @@
+[submodule "ApiGateway"]
+	path = ApiGateway
+	url = https://github.com/chrisricky/ApiGateway.git
+[submodule "IdentityService"]
+	path = IdentityService
+	url = https://github.com/chrisricky/ApiGateway.git
+[submodule "OrderService"]
+	path = OrderService
+	url = https://github.com/chrisricky/ApiGateway.git
+[submodule "ProductService"]
+	path = ProductService
+	url = https://github.com/chrisricky/ApiGateway.git
